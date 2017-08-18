@@ -1,8 +1,7 @@
 ## User to Domain Object relationship
-### Customer reviews a Restaurant
 
--alice searches for the restaurant she wants to write the review on home page and navigates to the restaurant list screen and she picks the restaurant she wants to review.
+### Customer likes/favorites a restaurant
 
-alice clicks on "Write a Review button on the details page of the restaurant, navigates her to "Write a Review" page, where she can give the review and rating with her name and any pictures she wants to link and adds the review.
+-alice logs in and search for the restaurant she wants to add to her favorites list, she is navigated to the restaurant list page from where clicks on the restaurant and in the details page alice clicks on the "favorite" button and the restaurant is added to her favorite list.
 
--alice can view all the reviews she has written on her profile page which is the customer profile page.
+-alice can see all her favorite/like restaurants in the customer profile page listed under the section "Restaurants you like"
