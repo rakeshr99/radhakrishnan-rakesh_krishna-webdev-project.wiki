@@ -1,3 +1,4 @@
+## User follows a User
 ### Customer follows an Owner of a restaurant 
 
 Registered Customer alice logs in by clicking on the login button on the navbar and by providing the registered username and password
