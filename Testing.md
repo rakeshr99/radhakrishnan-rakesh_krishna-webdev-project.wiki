@@ -5,16 +5,16 @@ Registered Customer alice logs in by clicking on the login button on the navbar 
 
 -clicks on registered owners button and clicks on the Owner alice wants to follow and clicks on "Follow Me" button and navigates back to the home page. 
 
-2)
--alice searches for the nearby restaurants by name of the restaurant "five guys" and is navigated to the list screen with all the search results, where she can see the name , reviews count , rating and the picture of the restaurant
+2)alice searches for the nearby restaurants by name of the restaurant "five guys" and is navigated to the list screen with all the search results, where she can see the name , reviews count , rating and the picture of the restaurant
 
-3)
--alice then clicks on a particular restaurant from the list and it navigates alice to that restaurants details page. Where she can see the details of that restaurant and can click on "<" and ">" on the carousal to view the pictures of the restaurant.
+3)alice then clicks on a particular restaurant from the list and it navigates alice to that restaurants details page. Where she can see the details of that restaurant and can click on "<" and ">" on the carousal to view the pictures of the restaurant.
 
 4)Then in details page alice clicks on the reviews button and view the reviews of the restaurant.
 
 5)alice navigates to her profile page by clicking on "my profile" on details page or "customer profile" on home page
 and she can see all the Owners she follows under the "owners you follow" tag.
 
-6)
+6)alice searches for the restaurant she wants to write the review and clicks on "Write a Review button on the details page of the restaurant, navigates her to "Write a Review" page, where she can give the review and rating with her name and any pictures she wants to link and adds the review.
+
+7)alice can navigate back to her profile and see all the reviews that she has written till date listed under "your reviews" section
 
