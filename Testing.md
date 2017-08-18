@@ -16,5 +16,13 @@ and she can see all the Owners she follows under the "owners you follow" tag.
 
 6)alice searches for the restaurant she wants to write the review and clicks on "Write a Review button on the details page of the restaurant, navigates her to "Write a Review" page, where she can give the review and rating with her name and any pictures she wants to link and adds the review.
 
-7)alice can navigate back to her profile and see all the reviews that she has written till date listed under "your reviews" section
+7)alice can navigate back to her profile and see all the reviews that she has written till date listed under "your reviews" section.
+
+8)login as admin by giving username and password as admin and the admin logs in and clicks on the admin tab where he can see all the list of all users registered with the application and clicks on "+" symbol on the navbar and creates a new user and this user will be displayed on the list of users once returned to the admin profile again.
+
+9)in admin profile he/she can see list of all users 
+
+10)on clicking on the update button admin can update the details of the user.
+
+11)if admin wants to delete a user he/she can click on delete button and refresh the page to see that the user is indeed  deleted from the list of users.
 
