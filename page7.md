@@ -1,4 +1,4 @@
-##Other Functionalities
+## Other Functionalities
 
 1) Owner(bob) can create a restaurant with all the details and it will be shown in the restaurant 
 list screen after the search results retrieved from the Yelp API.(note: all fields in the create restaurant page are mandatory to create the restaurant)
