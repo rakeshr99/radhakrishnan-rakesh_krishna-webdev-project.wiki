@@ -26,5 +26,5 @@ and she can see all the Owners she follows under the "owners you follow" tag.
 
 11)if admin wants to delete a user he/she can click on delete button and refresh the page to see that the user is indeed  deleted from the list of users.
 
-Note: Please add all the input fields before submitting any create/update page.
+Note: Please add all the input fields before submitting any create/update page/register.
 
